@@ -2,8 +2,6 @@
 
 This repository contains my implementation of the **Cloud Resume Challenge (AWS)**, built with an emphasis on **real-world cloud architecture, infrastructure ownership boundaries, CI/CD discipline, and production safety** rather than tutorial shortcuts.
 
-🔗 **Live Website:** https://shatrujitbiswal.com  
-
 ---
 
 ## Overview
